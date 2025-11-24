@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roche Bobois Living • 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap');
+    
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter', sans-serif; background:#f8f5f2; color:#222; line-height:1.6; }
+    header { height:100vh; background:url('https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=4000') center/cover no-repeat; position:relative; }
+    .overlay { position:absolute; inset:0; background:rgba(0,0,0,0.25); }
+    .logo { position:absolute; top:40px; left:50%; transform:translateX(-50%); font-family:'Playfair Display',serif; font-size:42px; color:white; letter-spacing:8px; }
+    .hero-text { position:absolute; bottom:120px; left:50%; transform:translateX(-50%); text-align:center; color:white; }
+    .hero-text h1 { font-family:'Playfair Display',serif; font-size:68px; margin-bottom:16px; }
+    .hero-text p { font-size:20px; max-width:700px; margin:0 auto 32px; }
+    .btn { display:inline-block; padding:16px 48px; background:#1a1a1a; color:white; text-decoration:none; font-weight:500; letter-spacing:2px; transition:0.3s; }
+    .btn:hover { background:#444; }
+
+    section { padding:120px 5%; max-width:1400px; margin:0 auto; }
+    h2 { font-family:'Playfair Display',serif; font-size:48px; text-align:center; margin-bottom:80px; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit, minmax(380px,1fr)); gap:60px; }
+    .product h3 { font-family:'Playfair Display',serif; font-size:32px; margin:24px 0 16px; }
+    .product p { font-size:16px; color:#555; margin-bottom:24px; }
+    .price { font-weight:500; font-size:18px; }
+
+    footer { background:#1a1a1a; color:white; text-align:center; padding:80px 20px; }
+    footer .logo { color:white; font-size:36px; letter-spacing:6px; margin-bottom:20px; display:block; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="overlay"></div>
+    <div class="logo">ROCHE BOBOIS</div>
+    <div class="hero-text">
+      <h1>Roche Bobois Living</h1>
+      <p>French luxury meets discreet technology. Welcome to 2026.</p>
+      <a href="#collection" class="btn">Discover the New Collection</a>
+    </div>
+  </header>
+
+  <section id="collection">
+    <h2>2026 Collection</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://via.placeholder.com/800x1000/111/fff?text=Néo+Mah+Jong" alt="Néo Mah Jong">
+        <h3>Néo Mah Jong</h3>
+        <p>The iconic modular sofa, refreshed for city living. Smaller modules, outdoor version, 25 new fabrics including recycled velvet. Starting at 4 900 €.</p>
+        <div class="price">From 4 900 €</div>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/800x1000/111/fff?text=Éter+Luminaire" alt="Éter Luminaire">
+        <h3>Éter Luminaire</h3>
+        <p>A living chandelier in hand-blown Murano glass. Automatically adapts light to the mood of the room and receives new artist scenes every year.</p>
+        <div class="price">From 18 000 €</div>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/800x1000/111/fff?text=Reflet+Mirror" alt="Reflet Mirror">
+        <h3>Reflet Mirror</h3>
+        <p>By day a perfect mirror, by night an infinite calming landscape with Devialet sound. 50 curated scenes, voice control, zero light pollution.</p>
+        <div class="price">From 7 900 €</div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="logo">ROCHE BOBOIS PARIS</div>
+    <p>© 2026 Roche Bobois – All rights reserved<br>
+       Anna • Louis • Chloé – Master in Luxury Management & Digital Strategy</p>
+  </footer>
+
+</body>
+</html>
